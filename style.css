@@ -1,0 +1,118 @@
+* {
+
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Kumbh Sans', sans-serif;
+    background: hsl(185, 75%, 39%);
+    color: hsl(229, 23%, 23%);
+}
+
+.wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    gap: 32px;
+}
+
+.container {
+    position: relative;
+    width: 320px;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+.attribution {
+    font-size: 0.75rem;
+    text-align: center;
+    color: #ffffff;
+}
+
+.card-header {
+    height: 140px;
+    background: hsl(185, 75%, 39%);
+    background-image: url('images/bg-pattern-top.svg');
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+.card-content {
+    padding: 90px 24px 24px;
+}
+
+.img {
+    position: absolute;
+    top: 94px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    border: 6px solid white;
+    overflow: hidden;
+    background: white;
+}
+
+.victor {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1 {
+    text-align: center;
+    font-size: 18px;
+    margin: 0;
+    font-weight: 700;
+}
+
+h1 span {
+    margin-left: 8px;
+    color: hsl(229, 23%, 23%);
+    font-weight: 400;
+}
+
+p {
+    text-align: center;
+    margin: 12px 0 30px;
+    color: hsl(227, 10%, 46%);
+    font-size: 14px;
+}
+
+.F {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid hsl(225, 10%, 92%);
+    padding-top: 24px;
+    gap: 16px;
+}
+
+.stat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+}
+
+.stat-value {
+    font-weight: 700;
+    font-size: 18px;
+    color: hsl(229, 23%, 23%);
+}
+
+.stat-label {
+    font-size: 12px;
+    color: hsl(227, 10%, 46%);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
